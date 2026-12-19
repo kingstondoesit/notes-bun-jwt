@@ -1,4 +1,4 @@
-import { injectable, inject } from 'bunavel';
+import { Injectable, inject } from 'bunavel';
 import { Cron } from 'bunavel/schedule';
 import { Sql } from 'bunavel/sql'
 import { AppConfig } from '../config/app.config';
